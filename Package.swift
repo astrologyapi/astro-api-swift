@@ -4,7 +4,7 @@
 import PackageDescription
 
 let package = Package(
-    name: "AstrologyAPI",
+    name: "astro-api-swift",
     platforms: [
         .iOS(.v15),
         .macOS(.v12),
@@ -16,20 +16,11 @@ let package = Package(
             name: "AstrologyAPI",
             targets: ["AstrologyAPI"]
         ),
-        .executable(
-            name: "AstrologyAPIQA",
-            targets: ["AstrologyAPIQA"]
-        ),
     ],
     targets: [
         .target(
             name: "AstrologyAPI",
             path: "Sources/AstrologyAPI"
-        ),
-        .executableTarget(
-            name: "AstrologyAPIQA",
-            dependencies: ["AstrologyAPI"],
-            path: "Sources/AstrologyAPIQA"
         ),
         .testTarget(
             name: "AstrologyAPITests",
