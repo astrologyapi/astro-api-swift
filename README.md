@@ -17,7 +17,7 @@ Add the package to your `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/astrologyapi/astrologyapi-swift.git", from: "1.0.0")
+    .package(url: "https://github.com/astrologyapi/astro-api-swift", from: "1.0.0")
 ]
 ```
 
