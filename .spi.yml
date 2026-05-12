@@ -1,0 +1,6 @@
+version: 1
+builder:
+  configs:
+    - documentation_targets: [AstrologyAPI]
+      platform: ios
+      swift_version: 6.0
