@@ -4,7 +4,7 @@
 import PackageDescription
 
 let package = Package(
-    name: "astro-api-swift",
+    name: "astrologyapi",
     platforms: [
         .iOS(.v15),
         .macOS(.v12),
